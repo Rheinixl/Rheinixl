@@ -1,96 +1,80 @@
+
 # Stuart Lin
 
-**MS Computer Science @ Emory University**  
-**BS Computer Science & Mathematics @ Emory University**
+**M.S. Computer Science, Emory University** — expected May 2027  
+**B.S. Mathematics and Computer Science, Emory University** — May 2026
 
-[LinkedIn](https://www.linkedin.com/in/xiaostuartlin/)  
-Email: xlin233@emory.edu
-
----
+[GitHub](https://github.com/Rheinixl) · [LinkedIn](https://www.linkedin.com/in/xiaostuartlin/) · [Email](mailto:xlin233@emory.edu) · [CV (PDF)](Stuart_Lin_CV.pdf)
 
 ## About Me
 
-I am a computer science and mathematics student at Emory University in the BS/MS program. My interests sit at the intersection of human–computer interaction, artificial intelligence, game development, and data science.
+I'm a master's student in Computer Science at Emory University, where I study how machine learning can help us understand people through their interactions with computers. My work sits at the intersection of **human-computer interaction (HCI), representation learning, behavioral biometrics, and user modeling**.
 
-I have worked on applied AI projects in Emory’s AI Data Lab, completed a backend engineering internship in fintech, and served as coordinator and coach for Emory’s League of Legends varsity team. Most of my work involves building systems—ranging from machine learning pipelines to SDL3-based game engines and experimental HCI prototypes.
+I'm particularly interested in learning from cursor and other interaction traces to understand individual differences in behavior, movement, and skill—and in how those insights might inform adaptive interfaces, personalized training, and intelligent interactive systems. Games and esports are a recurring source of questions and motivation for my work.
 
----
+I publish as **Xiao Stuart Lin** and am applying to PhD programs for Fall 2027 in HCI, human-centered AI, and related areas.
 
-## Projects
+## Publications
 
-### League of Legends Draft Prediction  
-https://github.com/Rheinixl/League-of-Legends-Ban-Pick-Predictor
+**Xiao Stuart Lin** and Davide Fossati. (2026). **Identity Flagging from Cursor Traces via Disentangled Identity Embeddings and Clustering Methods.** *Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)*, C3 Short Paper.  
+[Paper (PDF)](https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/paper_332.pdf) · [Official proceedings](https://icce2026.csse.canterbury.ac.nz/proceedings/)
 
-Predicts the next champion pick or ban in League of Legends draft using multiple models, with comparative analysis across approaches.
+We investigate whether mouse-trajectory representations can distinguish relatively stable user-specific characteristics from time-varying movement dynamics. Our recurrent model learns identity and dynamics latents, reconstructs cursor trajectories, and uses session-level identity embeddings to flag simulated impostor sessions on the Balabit Mouse Dynamics Challenge dataset. The results support **partial**, rather than complete, disentanglement; practical authentication and generalization to unseen users remain open questions.
 
-### Anime Recommendation System  
-https://github.com/NateHu203/CS-470-Anime-Recommendation-System
+## Current Research
 
-A web-based recommendation system built with collaborative filtering. Includes a Flask backend and a UI that allows users to input ratings manually.
+### Master's Thesis — Behavioral Representation Learning for Personalized Aim Training
 
-### SDL3 Game Engine / Roguelike (Private)
+*Emory University · Advisor: Dr. Davide Fossati · 2025–present*
 
-A team-developed 2D game engine written in C++ using an ECS architecture, custom audio system, and dynamic combat mechanics.
+My thesis extends my work on cursor dynamics toward understanding individual movement patterns and their potential role in personalized practice.
 
-### HCI Interaction Prototypes  
-https://github.com/Rheinixl/TextEntry
+- **Developed:** Mouse-trajectory preprocessing and representation-learning pipelines, including disentangled identity and movement-dynamics embeddings and session-level clustering and anomaly analysis.
+- **In progress:** An IRB-approved human-participant study involving interactive mouse-based tasks, designed to collect behavioral data across participants' own computer setups and examine differences in movement characteristics and task performance.
+- **Exploring:** Whether learned representations can help identify meaningful skill-related patterns and eventually inform personalized aim-training recommendations. These training benefits have not yet been established experimentally.
 
-Experimental interaction and text-entry prototypes developed for HCI coursework and research exploration.
+I also contributed to a team usability study of the Emory University Library website, examining navigation, search workflows, and resource discoverability through HCI research methods.
 
----
+## Selected Projects
 
-## Resume
+### [League of Legends Ban/Pick Predictor](https://github.com/Rheinixl/League-of-Legends-Ban-Pick-Predictor)
 
-[Download CV (PDF)](Stuart_Lin_CV.pdf)
+A machine learning project examining next-pick and next-ban prediction in competitive *League of Legends* drafts, with Random Forest, XGBoost, and Transformer-based approaches.
 
----
+### [HCI Text-Entry Prototype](https://github.com/Rheinixl/TextEntry)
 
-## Research & Experience
+A browser-based text-entry interface built for an HCI study, reflecting my interest in experimental interaction design and evaluation.
 
-**Data Scientist — Emory AI Data Lab**  
-- Worked on applied AI projects with industry partners in Atlanta  
-- Focus areas included NLP, web scraping, data mining, and visualization  
-- Presented results through posters and end-of-semester showcases
+### [Anime Recommendation System](https://github.com/NateHu203/CS-470-Anime-Recommendation-System)
 
-**Back-End Engineering Intern — Bank of Shanghai**  
-- Developed MySQL-backed APIs for credit loan systems  
-- Implemented and tested full CRUD workflows
+A collaborative machine learning project for predicting user ratings and recommending anime from user preferences and item features, with Python-based models and a Flask interface.
 
-**Sales Assistant Intern — Shanghai Gloves & Headwear Co.**  
-- Assisted with customer communication, logistics coordination, and basic data analysis
+### Indie Roguelite and C++/SDL3 Game Engine *(private project)*
 
----
+Worked with a five-person team on a 2D roguelite prototype. Helped coordinate development and build an entity-component-system (ECS) engine with audio, collision detection, and gameplay systems.
 
-## Coursework
+### Riot Games Environment Recreation *(coursework project)*
 
-Machine Learning  
-Data Mining  
-Artificial Intelligence  
-Algorithms  
-Software Engineering  
-Linear Algebra  
-Statistics  
-Differential Equations  
-Computer Architecture
+Recreated a stylized game environment in Blender through 3D modeling, procedural materials, lighting, and rendering.
 
----
+## Experience
 
-## Leadership
+**Emory AI Data Lab — Data Science Research Team Member**  
+Worked on applied data collection and analysis, including web scraping, sentiment analysis, and visualization. Coordinated work within an interdisciplinary student team and presented project findings.
 
-**Coordinator & Coach — Emory League of Legends Varsity**  
-- Organized practice schedules and competition preparation  
-- Conducted draft review, VOD analysis, and strategy coaching
+**Bank of Shanghai — Back-End Engineering Intern**  
+Developed and tested MySQL-backed APIs and CRUD functionality for financial technology applications.
 
----
+**Emory League of Legends Varsity — Coordinator & Coach**  
+Coordinated team practices and competitive preparation, and provided draft strategy, gameplay review, and coaching.
 
-## Skills
+## Technical Skills
 
-**Programming Languages:** Python, Java, C, C++  
-**Tools & Frameworks:** Git, MySQL, Flask, SDL3, WEKA, Excel  
-**Spoken Languages:** English, Chinese, Spanish, Japanese
+- **Languages:** Python, C, C++, Java, JavaScript, HTML/CSS
+- **Machine learning and data:** PyTorch, scikit-learn, pandas, representation learning, clustering, model evaluation
+- **Development:** Git, Flask, MySQL, SDL3
+- **Research and creative tools:** HCI prototyping, human-participant study design, behavioral data analysis, Blender
 
----
+## Beyond Research
 
-## Personal
-
-I enjoy building game systems, watching Formula 1, and following esports. I previously ranked in the global top 0.1% in CSGO and stay active through sports such as baseball, tennis, ping pong, and basketball.
+I enjoy game development, esports, Formula 1, and competitive games. My background in competitive gaming and team coaching continues to shape how I think about skill, feedback, and adaptive experiences.

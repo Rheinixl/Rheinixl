@@ -3,7 +3,7 @@
 **M.S. Computer Science, Emory University** — expected May 2027  
 **B.S. Mathematics and Computer Science, Emory University** — May 2026
 
-[GitHub](https://github.com/Rheinixl) · [Google Scholar](https://scholar.google.com/citations?user=WpZ82NQAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/xiaostuartlin/) · [Email](mailto:xlin233@emory.edu) · [CV (PDF)](Stuart_Lin_CV.pdf) · [Personal Website](https://rheinixl.github.io/)
+[GitHub](https://github.com/Rheinixl) · [Google Scholar](https://scholar.google.com/citations?user=WpZ82NQAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/xiaostuartlin/) · [Email](mailto:xlin233@emory.edu) · [CV (PDF)](Stuart_Lin_CV.pdf) · [Personal Website](https://xiaostuartlin.com/)
 
 ## About Me
 
